@@ -1,5 +1,5 @@
-My first version controlled document.
-
+This document explores the cars dataset.
 ```{r}
-plot(cars)
+plot(cars, col = "red", xlab = "Speed (mph)", ylab = "Stopping distance (ft)")
+knitr::kable(summary(cars))
 ```
